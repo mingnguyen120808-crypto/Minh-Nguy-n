@@ -1,0 +1,33 @@
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local secrets & settings (never commit API keys!)
+.env
+*.env
+settings.json
+config.json
+
+# Generated media & temp files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+_du_lieu/
+Thanh pham/
+downloads/
+tts_lines/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
