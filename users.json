@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "username": "Admin",
+      "password_hash": "pbkdf2$ca77734c68c4a8758aeada19e75750ac$44b1505665506ab08e46f6ebe66f8c78c25084ea32b88075cdbcde593c43087b",
+      "plan": "ADMIN",
+      "expires_at": "",
+      "active": true
+    }
+  ]
+}
