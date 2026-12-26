@@ -1,0 +1,8 @@
+{
+    "changelog":  "Nâng cấp khôi phục \u0026 thử lại thông minh từng câu cho cả 7 bước: lưu checkpoint dịch từng lô (vi_partial.json), cache \u0026 tự thử lại 3 vòng riêng từng câu giọng đọc TTS lỗi (báo rõ số câu thiếu để Thử lại bù đúng phần đó, không bỏ hở câu!), lưu url_cache không tải lại video đã tải, bỏ qua màn duyệt khi Thử lại/Khôi phục, và nâng cấp ghép voice_track bằng buffer NumPy cố định (siêu nhanh \u0026 nhẹ RAM cả video 2–9 tiếng).",
+    "version":  "1.3.41",
+    "patch_size_kb":  1308.3,
+    "size_mb":  563.8,
+    "patch_url":  "https://raw.githubusercontent.com/mingnguyen120808-crypto/Minh-Nguy-n/main/app_patch.zip",
+    "download_url":  "https://github.com/mingnguyen120808-crypto/Minh-Nguy-n/releases/download/v1.1.0/BillineSub-v1.1.0-Windows-x64.zip"
+}

@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "username": "Billine",
+      "password_hash": "pbkdf2$ca77734c68c4a8758aeada19e75750ac$44b1505665506ab08e46f6ebe66f8c78c25084ea32b88075cdbcde593c43087b",
+      "plan": "ADMIN",
+      "expires_at": "",
+      "active": true
+    },
+    {
+      "username": "quangnguyen",
+      "password_hash": "pbkdf2$e3701d7fcf2bdbdc284aad96ec95ba27$e4fc629548e8188227d189d2433421d2b168c1488399066043ae468959bbba34",
+      "plan": "VIP",
+      "expires_at": "2027-01-29 11:10",
+      "active": true
+    },
+    {
+      "username": "huyhoang",
+      "password_hash": "pbkdf2$fc459d5645748b1a3e5dfc3ee0175482$25d421fc00c95f6b51c81f1ce8d12a04488d167bf08c64f1758d226fda0f7e0c",
+      "plan": "VIP",
+      "expires_at": "2026-12-26 12:00",
+      "active": true
+    },
+    {
+      "username": "quynhtrang",
+      "password_hash": "pbkdf2$f6faafdb2fd6b82c66b4927778e8f7b9$5d82006340521c59762f396fd9bbbebe7e7d1e7d67baf3483a44ea0cc0444e37",
+      "plan": "VIP",
+      "expires_at": "2026-12-25 23:02",
+      "active": true
+    },
+    {
+      "username": "thanhthuy",
+      "password_hash": "pbkdf2$4b034a75f871ebcbf71c559f9c3f7490$087d2c75ef110191df1f09de73a8674de38e2fca1f8b01fb4555ff45889a62da",
+      "plan": "VIP",
+      "expires_at": "2026-12-28 13:36",
+      "active": true
+    }
+  ]
+}
